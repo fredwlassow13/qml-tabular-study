@@ -149,7 +149,7 @@ DATASETS = {
 # ── Seed determinística ────────────────────────────────────────────────────────
 
 def make_seed(ds_name: str, fold: int) -> int:
-    key = f"{ds_name}|{ALGOTITHM}|{NOISE_TAG}|{fold}"
+    key = f"{ds_name}|{ALGORITHM}|{NOISE_TAG}|{fold}"
     return int(hashlib.md5(key.encode()).hexdigest(), 16) % (2**31)
 
 
